@@ -15,5 +15,5 @@ whitelists/blacklists the block with id `<block>`
 
 Example:
 
-`example = "+*", "-exmod:*", "-#exmod2:modtag", "+exmod:block"`  
+`example = ["+*", "-exmod:*", "-#exmod2:modtag", "+exmod:block"]`  
 whitelists all blocks *except* blocks from the mod "exmod" or containing tag "exmod2:modtag", but explicitly whitelists "exmod:block"
